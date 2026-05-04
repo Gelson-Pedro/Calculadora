@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Calculadora</title>
+</head>
+<body>
+    <main class="container">
+        <div id="calculadora">
+
+            <div id="text">
+                <input type="text" value="0">
+                <div id="calculos">
+                    <p> </p> 
+                    <span> </span>
+                </div>
+            </div>
+            
+            <div id="botoes" class="container">
+                <div id="acoes">
+                    <button class="operacoes" onclick="MoM()">+/-</button>
+                    <button class="operacoes" onclick="CE()">CE</button>
+                    <button class="operacoes" onclick="C()">C</button>
+                    <button class="operacoes" onclick="del()">del</button>
+
+               
+                    <button class="num" onclick="enterNumber(1)">1</button>
+                    <button class="num" onclick="enterNumber(2)">2</button>
+                    <button class="num" onclick="enterNumber(3)">3</button>
+                    <button class="operacoes" onclick="operacao('div')">/</button>
+                    <button class="num" onclick="enterNumber(4)">4</button>
+                    <button class="num" onclick="enterNumber(5)">5</button>
+                    <button class="num" onclick="enterNumber(6)">6</button>
+                    <button class="operacoes" onclick="operacao('mult')">*</button>
+                    <button class="num" onclick="enterNumber(7)">7</button>
+                    <button class="num" onclick="enterNumber(8)">8</button>
+                    <button class="num" onclick="enterNumber(9)">9</button>
+                    <button class="operacoes" onclick="operacao('sub')">-</button>
+                    <button class="num" onclick="enterNumber('.')">.</button>
+                    <button class="num" onclick="enterNumber(0)">0</button>
+                    <button class="operacoes"  onclick="igual()">=</button>
+                    <button class="operacoes" onclick="operacao('soma')">+</button>
+
+                </div>
+               
+            </div>
+
+        </div>
+    </main>
+    
+</body>
+<script src="../script/script.js"></script>
+</html>
